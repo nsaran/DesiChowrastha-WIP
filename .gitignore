@@ -1,0 +1,8 @@
+node_modules/
+build/
+.env
+.env.*
+!.env.example
+server/data/db.json
+npm-debug.log*
+.DS_Store

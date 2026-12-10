@@ -1,0 +1,16 @@
+{
+  "name": "desichowrastha-playground",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practice copy of the Desi Chowrastha admin panel with a mock backend and fake data",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev --prefix server\" \"npm start --prefix client\"",
+    "reset": "npm run reset --prefix server",
+    "test": "npm test --prefix server"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
