@@ -52,6 +52,9 @@ Your changes are saved in `server/data/db.json`. It is git-ignored, so each deve
 3. [docs/ONBOARDING.md](docs/ONBOARDING.md): a guided tour of the code, and how to add a feature.
 4. [docs/TASKS.md](docs/TASKS.md): practice tasks from easy to hard.
 5. [docs/MAPPING.md](docs/MAPPING.md): how the playground differs from the real app.
+6. [docs/API.md](docs/API.md): every endpoint, who can call it, and its request and response formats.
+7. [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): how the parts fit together, and the data model.
+8. [CONTRIBUTING.md](CONTRIBUTING.md): branches, commits, the pull request checklist and code style.
 
 ## Rules
 
