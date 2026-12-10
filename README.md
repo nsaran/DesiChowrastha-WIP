@@ -16,14 +16,16 @@ Included features: login with roles, restaurants, menu, orders (with status flow
 
 ## Quick start
 
-You need Node.js 20 or newer.
+New here? Follow [docs/SETUP.md](docs/SETUP.md) once, then [docs/RUNNING.md](docs/RUNNING.md).
+
+If you already have Node.js 20 or newer:
 
 ```bash
 npm run setup     # installs root, server and client dependencies
 npm run dev       # API on :3010, web app on :3000
 ```
 
-On Windows PowerShell, if `npm` fails with an execution-policy error, use `npm.cmd` instead (for example `npm.cmd run dev`). If `npm` is not found right after installing Node, open a new terminal. The first client install can take a long time.
+On Windows PowerShell, use `npm.cmd` if `npm` gives an execution-policy error.
 
 Open http://localhost:3000 and click one of the demo accounts. All accounts use the password `playground`.
 
@@ -45,9 +47,11 @@ Your changes are saved in `server/data/db.json`. It is git-ignored, so each deve
 
 ## Where to go next
 
-1. [docs/ONBOARDING.md](docs/ONBOARDING.md): a guided tour of the code, and how to add a feature.
-2. [docs/TASKS.md](docs/TASKS.md): practice tasks from easy to hard.
-3. [docs/MAPPING.md](docs/MAPPING.md): how the playground differs from the real app.
+1. [docs/SETUP.md](docs/SETUP.md): install the tools and dependencies (once).
+2. [docs/RUNNING.md](docs/RUNNING.md): start the app, log in, reset data, and fix common problems.
+3. [docs/ONBOARDING.md](docs/ONBOARDING.md): a guided tour of the code, and how to add a feature.
+4. [docs/TASKS.md](docs/TASKS.md): practice tasks from easy to hard.
+5. [docs/MAPPING.md](docs/MAPPING.md): how the playground differs from the real app.
 
 ## Rules
 
