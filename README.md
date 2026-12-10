@@ -23,6 +23,8 @@ npm run setup     # installs root, server and client dependencies
 npm run dev       # API on :3010, web app on :3000
 ```
 
+On Windows PowerShell, if `npm` fails with an execution-policy error, use `npm.cmd` instead (for example `npm.cmd run dev`). If `npm` is not found right after installing Node, open a new terminal. The first client install can take a long time.
+
 Open http://localhost:3000 and click one of the demo accounts. All accounts use the password `playground`.
 
 | Account | Role | Restaurant |

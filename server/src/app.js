@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const { reset } = require('./db/store');
+const { requireRole } = require('./middleware/auth');
 
 const app = express();
 
@@ -26,7 +27,7 @@ app.post('/api/feedback', (req, res) => {
 });
 
 // Playground only: restore the seed data. Not part of the real app.
-app.post('/api/dev/reset', (req, res) => {
+app.post('/api/dev/reset', requireRole('owner'), (req, res) => {
     reset();
     res.json({ success: true, message: 'Data reset to seed' });
 });

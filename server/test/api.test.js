@@ -119,11 +119,19 @@ test('inventory usage cannot exceed stock on hand', async () => {
     assert.equal(ok.body.quantity, item.quantity - 1);
 });
 
+test('reset endpoint is owner only', async () => {
+    reset();
+    const manager = await login('manager.downtown@playground.dev');
+    assert.equal((await call('POST', '/api/dev/reset')).status, 401);
+    assert.equal((await call('POST', '/api/dev/reset', { token: manager })).status, 403);
+});
+
 test('reset endpoint restores seed data', async () => {
+    reset();
     const token = await login('owner@playground.dev');
     const [item] = (await call('GET', '/api/inventory?location=DOWNTOWN', { token })).body;
     await call('POST', '/api/inventory/usage', { token, body: { id: item.id, amount: 1 } });
-    await call('POST', '/api/dev/reset');
+    await call('POST', '/api/dev/reset', { token });
     const [after] = (await call('GET', '/api/inventory?location=DOWNTOWN', { token })).body;
     assert.equal(after.quantity, item.quantity);
 });
