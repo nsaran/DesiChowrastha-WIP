@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './utils/AuthProvider';
@@ -28,6 +29,7 @@ const App = () => (
                 {/* Owner only */}
                 <Route path="/dashboard" element={<RoleProtectedRoute allowedRoles={['owner']}><AdminDashboard /></RoleProtectedRoute>} />
                 <Route path="/dashboard/:restaurantId/inventoryManagement" element={<RoleProtectedRoute allowedRoles={['owner']}><InventoryManagementComponent /></RoleProtectedRoute>} />
+                <Route path="/dashboard/:restaurantId/supplierInvoices" element={<RoleProtectedRoute allowedRoles={['owner']}><SupplierInvoiceVerification /></RoleProtectedRoute>} />
 
                 {/* Owner, manager and chef */}
                 <Route path="/dashboard/:restaurantId" element={<RoleProtectedRoute allowedRoles={['owner', 'manager', 'chef']}><RestaurantDashboard /></RoleProtectedRoute>} />
