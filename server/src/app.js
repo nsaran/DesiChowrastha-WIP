@@ -19,6 +19,7 @@ app.use('/api/restaurants', require('./routes/restaurants'));
 app.use('/api/menu', require('./routes/menu'));
 app.use('/api/orders', require('./routes/orders'));
 app.use('/api/inventory', require('./routes/inventory'));
+app.use('/api/supplier-invoices', require('./routes/supplierInvoices'));
 
 // STUB. The real app emails the owner. Here the message is only logged.
 app.post('/api/feedback', (req, res) => {

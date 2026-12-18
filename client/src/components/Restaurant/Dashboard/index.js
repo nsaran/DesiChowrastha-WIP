@@ -1,3 +1,4 @@
+
 import React, { useContext } from 'react';
 import { Card, Row, Col } from 'antd';
 import { Link, useParams } from 'react-router-dom';
@@ -9,7 +10,8 @@ import { AuthContext } from '../../../utils/AuthProvider';
 const SECTIONS = [
     { path: 'menu', title: 'Menu', description: 'Add, edit and hide dishes', roles: ['owner', 'manager'] },
     { path: 'orders', title: 'Orders', description: 'Track and update orders', roles: ['owner', 'manager', 'chef'] },
-    { path: 'inventoryManagement', title: 'Inventory', description: 'Stock levels and usage', roles: ['owner'] }
+    { path: 'inventoryManagement', title: 'Inventory', description: 'Stock levels and usage', roles: ['owner'] },
+    { path: 'supplierInvoices', title: 'Supplier Invoice Verification', description: 'Verify supplier invoices and detect billing discrepancies', roles: ['owner'] }
 ];
 
 const RestaurantDashboard = () => {

@@ -94,7 +94,81 @@ function buildSeed() {
         }
     });
 
-    return { restaurants: RESTAURANTS.map((r) => ({ ...r })), users: USERS.map((u) => ({ ...u })), menu, inventory, orders };
+    
+    const suppliers = [
+        {
+            id: 'sup_001',
+            name: 'Demo Food Supplies'
+        }
+    ];
+
+    const purchaseOrders = [
+        {
+            id: 'PO-1001',
+            supplierId: 'sup_001',
+            restaurantId: 'DOWNTOWN',
+            items: [
+                {
+                    inventoryItemId: 'i_downtown_1',
+                    name: 'Basmati Rice',
+                    unit: 'kg',
+                    quantity: 20,
+                    unitPrice: 4.50
+                },
+                {
+                    inventoryItemId: 'i_downtown_2',
+                    name: 'Chicken',
+                    unit: 'kg',
+                    quantity: 15,
+                    unitPrice: 8.50
+                },
+                {
+                    inventoryItemId: 'i_downtown_4',
+                    name: 'Cooking Oil',
+                    unit: 'L',
+                    quantity: 10,
+                    unitPrice: 3.80
+                }
+            ]
+        }
+    ];
+
+    const goodsReceipts = [
+        {
+            id: 'GR-1001',
+            purchaseOrderId: 'PO-1001',
+            restaurantId: 'DOWNTOWN',
+            items: [
+                {
+                    inventoryItemId: 'i_downtown_1',
+                    quantity: 20
+                },
+                {
+                    inventoryItemId: 'i_downtown_2',
+                    quantity: 15
+                },
+                {
+                    inventoryItemId: 'i_downtown_4',
+                    quantity: 8
+                }
+            ]
+        }
+    ];
+
+    const supplierInvoices = [];
+
+    return {
+        restaurants: RESTAURANTS.map((r) => ({ ...r })),
+        users: USERS.map((u) => ({ ...u })),
+        menu,
+        inventory,
+        orders,
+        suppliers,
+        purchaseOrders,
+        goodsReceipts,
+        supplierInvoices
+    };
+
 }
 
 module.exports = { buildSeed };

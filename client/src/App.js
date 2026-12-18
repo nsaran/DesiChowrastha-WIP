@@ -9,6 +9,7 @@ import RestaurantDashboard from './components/Restaurant/Dashboard';
 import MenuComponent from './components/Restaurant/Menu';
 import OrdersComponent from './components/Restaurant/Orders';
 import InventoryManagementComponent from './components/Restaurant/InventoryManagement';
+import SupplierInvoiceVerification from './components/Restaurant/SupplierInvoiceVerification';
 
 /**
  * Route table. Same pattern as the real app: wrap each page in
